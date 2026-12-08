@@ -27,27 +27,6 @@ O corpus tem dois papéis diferentes no experimento:
 1. **Base de recuperação.** Todos os sete livros são carregados, divididos em trechos (*chunks*), convertidos em embeddings e gravados no Chroma de cada pipeline. Os pipelines só consultam esse índice ao responder.
 2. **Fonte do dataset de avaliação.** As 90 perguntas e respostas de referência de `eval-dataset/qa_dataset_90.json` foram escritas a partir da leitura direta de **seis** desses livros. O campo `source_book` de cada item indica a obra de origem.
 
-### Distribuição das perguntas por livro
-
-| Livro (`source_book`) | Perguntas | % |
-|---|---:|---:|
-| Lógica de programação (Forbellone) | 51 | 56,7% |
-| Entendendo Algoritmos (Bhargava) | 21 | 23,3% |
-| Fundamentos da programação de computadores (Ascencio et al.) | 9 | 10,0% |
-| Introdução à programação com Python (Menezes) | 4 | 4,4% |
-| Algoritmos: Lógica para desenvolvimento... (Manzano, Oliveira) | 3 | 3,3% |
-| Algoritmos e Programação de Computadores (Junior, Nakamiti) | 2 | 2,2% |
-| Conceitos de Linguagens de Programação (Sebesta) | 0 | 0,0% |
-| **Total** | **90** | **100%** |
-
-A distribuição não é uniforme porque cada livro aborda o domínio com uma profundidade diferente. Os livros introdutórios (Forbellone, Ascencio, Nakamiti) concentram os fundamentos: variáveis, operadores, decisão e repetição. Os temas mais avançados, como recursão, busca e ordenação, complexidade, pilhas e filas, tabelas hash e registros, vêm principalmente de Bhargava e de Manzano e Oliveira.
-
-### Por que Sebesta não é fonte de perguntas
-
-O livro de Sebesta foi **retirado como fonte** depois de uma auditoria de temas. Ele trata do projeto e da implementação de linguagens de programação, como vinculação de tipos e resolução de escopo, e isso é uma disciplina diferente de "lógica de programação". As cinco perguntas que tinham Sebesta como fonte foram substituídas por perguntas sobre tabelas hash e registros, temas cobertos pelos outros livros.
-
-O livro **continua no índice** de todos os pipelines. Na prática, ele funciona como um documento distrator: o recuperador precisa evitar trechos de Sebesta quando a pergunta é sobre lógica de programação, e isso afeta métricas como `context_precision`.
-
 ## Onde o corpus fica no repositório de código
 
 No `benchmarking-rags-dataset`, cada pipeline lê os livros de uma pasta própria:

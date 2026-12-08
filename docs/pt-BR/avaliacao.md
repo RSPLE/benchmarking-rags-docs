@@ -37,7 +37,7 @@ Exemplo:
 5. Verificação de que cada pergunta pode ser respondida só com o corpus.
 6. Verificação de que nenhuma pergunta é repetida ou uma reformulação trivial de outra.
 
-O dataset aumenta de 10 para 90 o número de perguntas usadas nos projetos originais. Com só 10 perguntas, as métricas variavam muito de uma execução para outra. A distribuição das perguntas por livro está em [Corpus](corpus.md#distribuição-das-perguntas-por-livro).
+O dataset aumenta de 10 para 90 o número de perguntas usadas nos projetos originais. Com só 10 perguntas, as métricas variavam muito de uma execução para outra.
 
 ## Procedimento de avaliação
 

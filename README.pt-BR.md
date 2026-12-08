@@ -43,17 +43,17 @@ Este repositório explica **o que** o experimento faz e **com quais livros**. El
 
 ## Livros do corpus
 
-| Arquivo em `books/` | Obra | Autoria | Páginas | Perguntas no dataset |
-|---|---|---|---:|---:|
-| `forbellone-logica-de-programacao.pdf` | Lógica de Programação | André Luiz Villar Forbellone, Henri Frederico Eberspächer | 154 | 51 |
-| `bhargava-entendendo-algoritmos.pdf` | Entendendo Algoritmos (*Grokking Algorithms*) | Aditya Y. Bhargava | 273 | 21 |
-| `ascencio-fundamentos-da-programacao-de-computadores.pdf` | Fundamentos da Programação de Computadores: algoritmos, Pascal, C/C++ e Java | Ana Fernanda Gomes Ascencio, Edilene Aparecida Veneruchi de Campos | 535 | 9 |
-| `menezes-introducao-a-programacao-com-python.pdf` | Introdução à Programação com Python | Nilo Ney Coutinho Menezes | 274 | 4 |
-| `manzano-oliveira-algoritmos-logica-para-desenvolvimento.pdf` | Algoritmos: Lógica para Desenvolvimento de Programação de Computadores (28ª ed.) | José Augusto N. G. Manzano, Jayr Figueiredo de Oliveira | 288 | 3 |
-| `junior-nakamiti-algoritmos-e-programacao-de-computadores.pdf` | Algoritmos e Programação de Computadores | Dilermando Piva Junior, Gilberto Nakamiti et al. | 470 | 2 |
-| `sebesta-conceitos-de-linguagens-de-programacao.pdf` | Conceitos de Linguagens de Programação | Robert W. Sebesta | 610 | 0 |
+| Arquivo em `books/` | Obra | Autoria | Páginas |
+|---|---|---|---:|
+| `forbellone-logica-de-programacao.pdf` | Lógica de Programação | André Luiz Villar Forbellone, Henri Frederico Eberspächer | 154 |
+| `bhargava-entendendo-algoritmos.pdf` | Entendendo Algoritmos (*Grokking Algorithms*) | Aditya Y. Bhargava | 273 |
+| `ascencio-fundamentos-da-programacao-de-computadores.pdf` | Fundamentos da Programação de Computadores: algoritmos, Pascal, C/C++ e Java | Ana Fernanda Gomes Ascencio, Edilene Aparecida Veneruchi de Campos | 535 |
+| `menezes-introducao-a-programacao-com-python.pdf` | Introdução à Programação com Python | Nilo Ney Coutinho Menezes | 274 |
+| `manzano-oliveira-algoritmos-logica-para-desenvolvimento.pdf` | Algoritmos: Lógica para Desenvolvimento de Programação de Computadores (28ª ed.) | José Augusto N. G. Manzano, Jayr Figueiredo de Oliveira | 288 |
+| `junior-nakamiti-algoritmos-e-programacao-de-computadores.pdf` | Algoritmos e Programação de Computadores | Dilermando Piva Junior, Gilberto Nakamiti et al. | 470 |
+| `sebesta-conceitos-de-linguagens-de-programacao.pdf` | Conceitos de Linguagens de Programação | Robert W. Sebesta | 610 |
 
-Todos os sete livros são indexados pelos pipelines. O livro de Sebesta faz parte do índice, mas nenhuma pergunta do dataset usa esse livro como fonte. Os detalhes estão em [docs/pt-BR/corpus.md](docs/pt-BR/corpus.md).
+Todos os sete livros são indexados pelos pipelines. O livro de Sebesta faz parte do índice, mas nenhuma pergunta do dataset usa esse livro como fonte.
 
 ## Direitos autorais
 

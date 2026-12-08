@@ -27,27 +27,6 @@ The corpus plays two different roles in the experiment:
 1. **Retrieval base.** All seven books are loaded, split into chunks, embedded, and stored in each pipeline's Chroma collection. When answering, the pipelines search only this index.
 2. **Source of the evaluation dataset.** The 90 questions and reference answers in `eval-dataset/qa_dataset_90.json` were written by reading **six** of these books directly. Each item's `source_book` field names its source.
 
-### Questions per book
-
-| Book (`source_book`) | Questions | % |
-|---|---:|---:|
-| Lógica de programação (Forbellone) | 51 | 56.7% |
-| Entendendo Algoritmos (Bhargava) | 21 | 23.3% |
-| Fundamentos da programação de computadores (Ascencio et al.) | 9 | 10.0% |
-| Introdução à programação com Python (Menezes) | 4 | 4.4% |
-| Algoritmos: Lógica para desenvolvimento... (Manzano, Oliveira) | 3 | 3.3% |
-| Algoritmos e Programação de Computadores (Junior, Nakamiti) | 2 | 2.2% |
-| Conceitos de Linguagens de Programação (Sebesta) | 0 | 0.0% |
-| **Total** | **90** | **100%** |
-
-The distribution is uneven because each book covers the domain in different depth. The introductory books (Forbellone, Ascencio, Nakamiti) hold the fundamentals: variables, operators, decisions, and loops. Advanced topics such as recursion, search and sorting, complexity, stacks and queues, hash tables, and records come mostly from Bhargava and from Manzano and Oliveira.
-
-### Why Sebesta is not a question source
-
-Sebesta's book was **removed as a source** after a topic audit. It covers the design and implementation of programming languages, such as type binding and scope resolution, which is a different discipline from "programming logic." The five questions first based on Sebesta were replaced with questions on hash tables and records, which the other books cover.
-
-The book **stays in the index** of every pipeline. In practice it acts as a distractor: the retriever must avoid Sebesta passages when a question is about programming logic, and this affects metrics such as `context_precision`.
-
 ## Where the corpus lives in the code repository
 
 In `benchmarking-rags-dataset`, each pipeline reads the books from its own folder:

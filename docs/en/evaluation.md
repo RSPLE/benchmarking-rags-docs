@@ -37,7 +37,7 @@ Example:
 5. A check that each question can be answered from the corpus alone.
 6. A check that no question repeats or trivially rephrases another.
 
-The dataset raises the number of questions from the original projects' 10 to 90. With only 10 questions, the metrics varied widely from one run to the next. The per-book distribution is in [Corpus](corpus.md#questions-per-book).
+The dataset raises the number of questions from the original projects' 10 to 90. With only 10 questions, the metrics varied widely from one run to the next.
 
 ## Evaluation procedure
 

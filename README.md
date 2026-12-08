@@ -43,17 +43,17 @@ This repository explains **what** the experiment does and **with which books**. 
 
 ## Books in the corpus
 
-| File in `books/` | Book | Authors | Pages | Dataset questions |
-|---|---|---|---:|---:|
-| `forbellone-logica-de-programacao.pdf` | Lógica de Programação (*Programming Logic*) | André Luiz Villar Forbellone, Henri Frederico Eberspächer | 154 | 51 |
-| `bhargava-entendendo-algoritmos.pdf` | Entendendo Algoritmos (Portuguese edition of *Grokking Algorithms*) | Aditya Y. Bhargava | 273 | 21 |
-| `ascencio-fundamentos-da-programacao-de-computadores.pdf` | Fundamentos da Programação de Computadores (*Fundamentals of Computer Programming*) | Ana Fernanda Gomes Ascencio, Edilene Aparecida Veneruchi de Campos | 535 | 9 |
-| `menezes-introducao-a-programacao-com-python.pdf` | Introdução à Programação com Python (*Introduction to Programming with Python*) | Nilo Ney Coutinho Menezes | 274 | 4 |
-| `manzano-oliveira-algoritmos-logica-para-desenvolvimento.pdf` | Algoritmos: Lógica para Desenvolvimento de Programação de Computadores, 28th ed. (*Algorithms: Logic for Computer Programming Development*) | José Augusto N. G. Manzano, Jayr Figueiredo de Oliveira | 288 | 3 |
-| `junior-nakamiti-algoritmos-e-programacao-de-computadores.pdf` | Algoritmos e Programação de Computadores (*Algorithms and Computer Programming*) | Dilermando Piva Junior, Gilberto Nakamiti et al. | 470 | 2 |
-| `sebesta-conceitos-de-linguagens-de-programacao.pdf` | Conceitos de Linguagens de Programação (Portuguese edition of *Concepts of Programming Languages*) | Robert W. Sebesta | 610 | 0 |
+| File in `books/` | Book | Authors | Pages |
+|---|---|---|---:|
+| `forbellone-logica-de-programacao.pdf` | Lógica de Programação (*Programming Logic*) | André Luiz Villar Forbellone, Henri Frederico Eberspächer | 154 |
+| `bhargava-entendendo-algoritmos.pdf` | Entendendo Algoritmos (Portuguese edition of *Grokking Algorithms*) | Aditya Y. Bhargava | 273 |
+| `ascencio-fundamentos-da-programacao-de-computadores.pdf` | Fundamentos da Programação de Computadores (*Fundamentals of Computer Programming*) | Ana Fernanda Gomes Ascencio, Edilene Aparecida Veneruchi de Campos | 535 |
+| `menezes-introducao-a-programacao-com-python.pdf` | Introdução à Programação com Python (*Introduction to Programming with Python*) | Nilo Ney Coutinho Menezes | 274 |
+| `manzano-oliveira-algoritmos-logica-para-desenvolvimento.pdf` | Algoritmos: Lógica para Desenvolvimento de Programação de Computadores, 28th ed. (*Algorithms: Logic for Computer Programming Development*) | José Augusto N. G. Manzano, Jayr Figueiredo de Oliveira | 288 |
+| `junior-nakamiti-algoritmos-e-programacao-de-computadores.pdf` | Algoritmos e Programação de Computadores (*Algorithms and Computer Programming*) | Dilermando Piva Junior, Gilberto Nakamiti et al. | 470 |
+| `sebesta-conceitos-de-linguagens-de-programacao.pdf` | Conceitos de Linguagens de Programação (Portuguese edition of *Concepts of Programming Languages*) | Robert W. Sebesta | 610 |
 
-The pipelines index all seven books. Sebesta's book is part of the index, but no dataset question uses it as a source. See [docs/en/corpus.md](docs/en/corpus.md) for details.
+The pipelines index all seven books. Sebesta's book is part of the index, but no dataset question uses it as a source.
 
 ## Copyright
 
