@@ -1,6 +1,6 @@
 # Book corpus
 
-[Versão em português](../pt-BR/corpus.md) · [Back to start](../../README.en.md)
+[Versão em português](../pt-BR/corpus.md) · [Back to start](../../README.md)
 
 The corpus is the set of documents that the RAG pipelines index and search to answer questions. In `benchmarking-rags-dataset` it is made of **seven PDF books**, all in Portuguese, on programming logic, algorithms, and programming languages.
 

@@ -1,6 +1,6 @@
 # Pipelines RAG
 
-[English version](../en/pipelines.md) · [Voltar ao início](../../README.md)
+[English version](../en/pipelines.md) · [Voltar ao início](../../README.pt-BR.md)
 
 Esta página descreve a arquitetura do `benchmarking-rags-dataset` e o funcionamento de cada um dos seis pipelines comparados.
 

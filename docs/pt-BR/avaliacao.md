@@ -1,6 +1,6 @@
 # Avaliação
 
-[English version](../en/evaluation.md) · [Voltar ao início](../../README.md)
+[English version](../en/evaluation.md) · [Voltar ao início](../../README.pt-BR.md)
 
 Esta página descreve como o experimento avalia os pipelines: o dataset de perguntas, o procedimento de avaliação, as métricas e os dados registrados para cada resposta.
 

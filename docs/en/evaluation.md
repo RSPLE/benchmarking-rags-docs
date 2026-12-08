@@ -1,6 +1,6 @@
 # Evaluation
 
-[Versão em português](../pt-BR/avaliacao.md) · [Back to start](../../README.en.md)
+[Versão em português](../pt-BR/avaliacao.md) · [Back to start](../../README.md)
 
 This page describes how the experiment evaluates the pipelines: the question dataset, the evaluation procedure, the metrics, and the data recorded for each answer.
 
